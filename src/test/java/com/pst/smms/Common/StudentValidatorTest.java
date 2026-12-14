@@ -1,4 +1,4 @@
-﻿package com.pst.smms.Common;
+package com.pst.smms.Common;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
